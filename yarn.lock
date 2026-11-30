@@ -1383,13 +1383,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"adm-zip@npm:0.5.17":
-  version: 0.5.17
-  resolution: "adm-zip@npm:0.5.17"
-  checksum: 10c0/29b8f2a1070fc540ad9a45b13d0ceffd141d78e5a4501f102e978f0256f8290326009ccd3411213e90f3a810c830b39453548638879b3295ddc3814c20a8307b
-  languageName: node
-  linkType: hard
-
 "ajv-formats@npm:^2.1.1":
   version: 2.1.1
   resolution: "ajv-formats@npm:2.1.1"
@@ -1905,7 +1898,7 @@ __metadata:
     "@vitest/coverage-v8": "npm:^5.1.1"
     copy-webpack-plugin: "npm:^14.0.0"
     daikon: "npm:~1.2.46"
-    dcmjs: "npm:~0.52.3"
+    dcmjs: "npm:~0.53.6"
     dicom-parser: "npm:~1.8.21"
     diff: "npm:~5.2.0"
     dwv: "npm:~0.35.1"
@@ -1921,18 +1914,17 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"dcmjs@npm:~0.52.3":
-  version: 0.52.3
-  resolution: "dcmjs@npm:0.52.3"
+"dcmjs@npm:~0.53.6":
+  version: 0.53.6
+  resolution: "dcmjs@npm:0.53.6"
   dependencies:
     "@babel/runtime-corejs3": "npm:7.29.2"
-    adm-zip: "npm:0.5.17"
     gl-matrix: "npm:3.4.4"
     lodash.clonedeep: "npm:4.5.0"
     loglevel: "npm:1.9.2"
     ndarray: "npm:1.0.19"
     pako: "npm:2.1.0"
-  checksum: 10c0/a3e96f369697ba5bc8fede7108f4cfce87346d8078045400374474c74f544b98ddb65ae7565a1e3de02ac84fae0ae9e9d3575079839b2d686237f61a8b153157
+  checksum: 10c0/900be5587b69bc5bc291b3736df6de2471c221330dac662b03a557db86c65e41eb119a9ed2074613248459ef7bd96cd254501f4df4d5d36320ca0fe0c9f0ae56
   languageName: node
   linkType: hard
 
