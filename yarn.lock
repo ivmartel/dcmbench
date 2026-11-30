@@ -1901,7 +1901,7 @@ __metadata:
     dcmjs: "npm:~0.53.6"
     dicom-parser: "npm:~1.8.21"
     diff: "npm:~5.2.0"
-    dwv: "npm:~0.35.1"
+    dwv: "npm:~0.37.0"
     eslint: "npm:^10.15.0"
     globals: "npm:^17.14.0"
     html-webpack-plugin: "npm:^5.6.8"
@@ -1925,6 +1925,13 @@ __metadata:
     ndarray: "npm:1.0.19"
     pako: "npm:2.1.0"
   checksum: 10c0/900be5587b69bc5bc291b3736df6de2471c221330dac662b03a557db86c65e41eb119a9ed2074613248459ef7bd96cd254501f4df4d5d36320ca0fe0c9f0ae56
+  languageName: node
+  linkType: hard
+
+"dcmstdtojs@npm:0.2.0":
+  version: 0.2.0
+  resolution: "dcmstdtojs@npm:0.2.0"
+  checksum: 10c0/655e070c586bbd2058dc85bba08677a10a72f32eeb881ba08074a7fc02ea45094ae6d8301f3cbd232b62b566200367e2374a0c4e838f799bc33a1d049a6473e4
   languageName: node
   linkType: hard
 
@@ -2111,14 +2118,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dwv@npm:~0.35.1":
-  version: 0.35.1
-  resolution: "dwv@npm:0.35.1"
+"dwv@npm:~0.37.0":
+  version: 0.37.0
+  resolution: "dwv@npm:0.37.0"
   dependencies:
+    dcmstdtojs: "npm:0.2.0"
     jszip: "npm:^3.10.1"
-    konva: "npm:~9.3.20"
+    konva: "npm:~10.9.0"
     magic-wand-tool: "npm:~1.1.7"
-  checksum: 10c0/715f31e9d12a10850e43521df3f7a2c0cb937b284558feedf96f817bc3601a38654ff75630e47a1f2c7afd8a8191557b58ff4d469cdaf4b5f9d985ae8f8eadd7
+  checksum: 10c0/8309134992d6a755b3cf6a3bde64781ccbc411c0479fc932a4050b4ae5fe0b366674df3694ba22d398fa3f557efcd9dce3986af05935cb7bc965e763c0289b5e
   languageName: node
   linkType: hard
 
@@ -3114,10 +3122,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"konva@npm:~9.3.20":
-  version: 9.3.20
-  resolution: "konva@npm:9.3.20"
-  checksum: 10c0/726d52e7105c747a080ba9bfe35bf07fa9dd40c4ae122f061d55723d907b6b7a09e8476cb5277ca0bcaf5504f4f79805ae2db0c29b72c9715b96ceae5c2a1d06
+"konva@npm:~10.9.0":
+  version: 10.9.1
+  resolution: "konva@npm:10.9.1"
+  peerDependencies:
+    canvas: ^3.0.0
+    skia-canvas: ^3.0.0
+  peerDependenciesMeta:
+    canvas:
+      optional: true
+    skia-canvas:
+      optional: true
+  checksum: 10c0/497e89546a59c92abab6b485f72fa8582dcf72eae3d485ff6e39d9bcce76af47997f9ecf9dee2c38e0b7de9ca61f9969718640b0e1251e28a36cf84819881d50
   languageName: node
   linkType: hard
 
