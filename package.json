@@ -34,7 +34,7 @@
     "eslint": "^10.15.0",
     "globals": "^17.14.0",
     "html-webpack-plugin": "^5.6.8",
-    "vite": "^8.3.8",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2",
     "webpack": "^5.112.2",
     "webpack-cli": "^7.3.1",
