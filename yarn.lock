@@ -1914,7 +1914,7 @@ __metadata:
     eslint: "npm:^10.15.0"
     globals: "npm:^17.14.0"
     html-webpack-plugin: "npm:^5.6.8"
-    tinybench: "npm:^6.2.4"
+    tinybench: "npm:^6.2.5"
     vite: "npm:^8.4.2"
     vitest: "npm:^5.1.2"
     webpack: "npm:^5.112.2"
@@ -4513,10 +4513,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tinybench@npm:^6.2.4":
-  version: 6.2.4
-  resolution: "tinybench@npm:6.2.4"
-  checksum: 10c0/a5ca5727be05157819bc196e4a53f01b97fac84bff70e2966dc71946b1b90119f3e666a8ac37e3acb2bc9997fd2a031051f9a3309e7655aedd5acd0efcfc7046
+"tinybench@npm:^6.2.5":
+  version: 6.2.5
+  resolution: "tinybench@npm:6.2.5"
+  checksum: 10c0/35813c7ab9837f7a4b7429526ed09e56e843e4b1e5e2a298d352b9f09003aae58c8668945c573d741d282b826f3239f8ea8a95bdf02cd856c023b922da7a7068
   languageName: node
   linkType: hard
 
