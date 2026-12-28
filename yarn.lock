@@ -1902,7 +1902,7 @@ __metadata:
     daikon: "npm:~1.2.46"
     dcmjs: "npm:~0.53.6"
     dicom-parser: "npm:~1.8.21"
-    diff: "npm:~5.2.0"
+    diff: "npm:~10.0.1"
     dwv: "npm:~0.37.0"
     eslint: "npm:^10.17.0"
     globals: "npm:^17.15.1"
@@ -2036,10 +2036,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"diff@npm:~5.2.0":
-  version: 5.2.0
-  resolution: "diff@npm:5.2.0"
-  checksum: 10c0/aed0941f206fe261ecb258dc8d0ceea8abbde3ace5827518ff8d302f0fc9cc81ce116c4d8f379151171336caf0516b79e01abdc1ed1201b6440d895a66689eb4
+"diff@npm:~10.0.1":
+  version: 10.0.1
+  resolution: "diff@npm:10.0.1"
+  checksum: 10c0/5a545937e635f3a0823febb969e2a7dbfafdba202d9e186a708c764e2541de354865e2535f7290948772db0edc8e6b37deb8cfa6e19e87ce246fb54856aedd60
   languageName: node
   linkType: hard
 
