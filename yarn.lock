@@ -85,6 +85,96 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@dcmjs-org/core@npm:1.1.1":
+  version: 1.1.1
+  resolution: "@dcmjs-org/core@npm:1.1.1"
+  dependencies:
+    loglevel: "npm:1.9.2"
+    pako: "npm:2.1.0"
+  checksum: 10c0/ce13f7946514efd61d7cab43423371d7c79a761bc05b158eafaec8f1d3f4573752c1d8edfddf4127d8ad00fd521a431d9482a80442e49d6144d0e811d1377a66
+  languageName: node
+  linkType: hard
+
+"@dcmjs-org/dcmjs@npm:^1.1.1":
+  version: 1.1.1
+  resolution: "@dcmjs-org/dcmjs@npm:1.1.1"
+  dependencies:
+    "@babel/runtime-corejs3": "npm:7.29.2"
+    "@dcmjs-org/core": "npm:1.1.1"
+    "@dcmjs-org/encapsulated": "npm:1.1.1"
+    "@dcmjs-org/imaging": "npm:1.1.1"
+    "@dcmjs-org/media": "npm:1.1.1"
+    "@dcmjs-org/parser": "npm:1.1.1"
+    "@dcmjs-org/video": "npm:1.1.1"
+    gl-matrix: "npm:3.4.4"
+    lodash.clonedeep: "npm:4.5.0"
+    loglevel: "npm:1.9.2"
+    ndarray: "npm:1.0.19"
+    pako: "npm:2.1.0"
+  checksum: 10c0/d18b9f551efd8585be548a81d8e367c0bbd1e37acbe4e7ab9c0d8003f66c19d1000e64b11da7d3449388b59196fc3b3932dbd7e2374c32a6f090580284ed5ceb
+  languageName: node
+  linkType: hard
+
+"@dcmjs-org/dicomdir@npm:1.1.1":
+  version: 1.1.1
+  resolution: "@dcmjs-org/dicomdir@npm:1.1.1"
+  dependencies:
+    "@dcmjs-org/core": "npm:1.1.1"
+  checksum: 10c0/16db0cd57ebf589f542f5f0b79b36561a7ef1eb1be369fd74865ed424816211a3534b29047851af6465a6952616f5996ccd186f5a172a9a1cf57d110563298ee
+  languageName: node
+  linkType: hard
+
+"@dcmjs-org/encapsulated@npm:1.1.1":
+  version: 1.1.1
+  resolution: "@dcmjs-org/encapsulated@npm:1.1.1"
+  dependencies:
+    "@dcmjs-org/core": "npm:1.1.1"
+  checksum: 10c0/484a7aad57cae716d3211740ab420d6cc1fca45f6bf4196a7139916a7c06074f20601b213ec5a77335f67b6ca5ed6e4811910de8b7e10e162c41f2f91ebe1d7b
+  languageName: node
+  linkType: hard
+
+"@dcmjs-org/imaging@npm:1.1.1":
+  version: 1.1.1
+  resolution: "@dcmjs-org/imaging@npm:1.1.1"
+  dependencies:
+    "@dcmjs-org/core": "npm:1.1.1"
+  checksum: 10c0/1acc38e65fa529640834bc09093d13cf0c38261d4ed52973bc27ce7732b82deae42fbca37637e60ee008974602bcdfcd1cb0f49eabdc1b135802e47511b26802
+  languageName: node
+  linkType: hard
+
+"@dcmjs-org/media@npm:1.1.1":
+  version: 1.1.1
+  resolution: "@dcmjs-org/media@npm:1.1.1"
+  dependencies:
+    "@dcmjs-org/dicomdir": "npm:1.1.1"
+    "@dcmjs-org/encapsulated": "npm:1.1.1"
+    "@dcmjs-org/imaging": "npm:1.1.1"
+    "@dcmjs-org/video": "npm:1.1.1"
+  checksum: 10c0/6ee9fc90fb494683df1eb8e95883a3833470af578e29b812fd8345dca4ba333d12156e140a4c07705ce5026b1333f5d158f4d4783d29240fafae648a08bb1276
+  languageName: node
+  linkType: hard
+
+"@dcmjs-org/parser@npm:1.1.1":
+  version: 1.1.1
+  resolution: "@dcmjs-org/parser@npm:1.1.1"
+  dependencies:
+    "@dcmjs-org/core": "npm:1.1.1"
+    pako: "npm:2.1.0"
+  checksum: 10c0/913b21cd52e0b4f631390ffd2f4a8997d917c4f0d44d0f614ac3654a150b594438081e1d02d8ccb4e51f1df4239870f4855142cbd29c1d63ac71461cc5d1d39b
+  languageName: node
+  linkType: hard
+
+"@dcmjs-org/video@npm:1.1.1":
+  version: 1.1.1
+  resolution: "@dcmjs-org/video@npm:1.1.1"
+  dependencies:
+    "@dcmjs-org/core": "npm:1.1.1"
+    "@dcmjs-org/imaging": "npm:1.1.1"
+    "@dcmjs-org/parser": "npm:1.1.1"
+  checksum: 10c0/6440276a818eb7c8eb3ad8114c31c3589c9c3010ac5575105afac02949c90395ffb5f1559332bc7309b54b219e3e022f5516ca67a77f479f2e1b90791fddf358
+  languageName: node
+  linkType: hard
+
 "@discoveryjs/json-ext@npm:^1.1.0":
   version: 1.1.0
   resolution: "@discoveryjs/json-ext@npm:1.1.0"
@@ -1900,7 +1990,7 @@ __metadata:
     "@vitest/coverage-v8": "npm:^5.1.2"
     copy-webpack-plugin: "npm:^14.0.0"
     daikon: "npm:~1.2.46"
-    dcmjs: "npm:~0.53.6"
+    dcmjs: "npm:~1.1.1"
     dicom-parser: "npm:~1.8.21"
     diff: "npm:~5.2.0"
     dwv: "npm:~0.37.0"
@@ -1916,17 +2006,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"dcmjs@npm:~0.53.6":
-  version: 0.53.6
-  resolution: "dcmjs@npm:0.53.6"
+"dcmjs@npm:~1.1.1":
+  version: 1.1.1
+  resolution: "dcmjs@npm:1.1.1"
   dependencies:
-    "@babel/runtime-corejs3": "npm:7.29.2"
-    gl-matrix: "npm:3.4.4"
-    lodash.clonedeep: "npm:4.5.0"
-    loglevel: "npm:1.9.2"
-    ndarray: "npm:1.0.19"
-    pako: "npm:2.1.0"
-  checksum: 10c0/900be5587b69bc5bc291b3736df6de2471c221330dac662b03a557db86c65e41eb119a9ed2074613248459ef7bd96cd254501f4df4d5d36320ca0fe0c9f0ae56
+    "@dcmjs-org/dcmjs": "npm:^1.1.1"
+  checksum: 10c0/45eb763bdce1818c3d3513b1dc4a52c7a3891e7d63888f4153197e79b8eb9a391af2ea3a3f233a92358e7f0e7dfe0c3683c4aeae2fc27c6000e00948f76caa73
   languageName: node
   linkType: hard
 
